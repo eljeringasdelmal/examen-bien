@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12"
+      alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.examen2bredes.MainController"
+      stylesheets="@styles.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Sistema de Empleados"
+           style="-fx-font-size: 20px; -fx-text-fill: #1e3a8a; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="txtNombre" promptText="Nombre"/>
+
+    <TextField fx:id="txtTipo" promptText="Tipo (fijo, horas, comision)"/>
+
+    <TextField fx:id="txtSalario" promptText="Salario Base"/>
+
+    <TextField fx:id="txtAntiguedad" promptText="Antigüedad (años)"/>
+
+    <TextField fx:id="txtHoras" promptText="Horas trabajadas (solo tipo horas)"/>
+
+    <TextField fx:id="txtPagoHora" promptText="Pago por hora (solo tipo horas)"/>
+
+    <TextField fx:id="txtVentas" promptText="Ventas (solo tipo comisión)"/>
+
+    <Button text="Calcular" onAction="#calcular" maxWidth="Infinity"/>
+
+    <Label fx:id="lblResultado"/>
+
+</VBox>
